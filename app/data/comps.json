@@ -1,0 +1,66 @@
+{
+  "bk-prizm-201819-luka-280-base": [
+    { "date": "2026-06-18", "grade": "PSA 10", "price": 305, "type": "sold" },
+    { "date": "2026-06-11", "grade": "PSA 10", "price": 289, "type": "sold" },
+    { "date": "2026-05-30", "grade": "PSA 10", "price": 320, "type": "sold" },
+    { "date": "2026-06-15", "grade": "PSA 9", "price": 105, "type": "sold" },
+    { "date": "2026-06-02", "grade": "PSA 9", "price": 96, "type": "sold" },
+    { "date": "2026-06-20", "grade": "Raw", "price": 38, "type": "sold" },
+    { "date": "2026-06-09", "grade": "Raw", "price": 44, "type": "sold" },
+    { "date": "2026-06-24", "grade": "Raw", "price": 41, "type": "active" }
+  ],
+  "bk-prizm-201819-luka-280-silver": [
+    { "date": "2026-06-17", "grade": "PSA 10", "price": 1850, "type": "sold" },
+    { "date": "2026-06-04", "grade": "PSA 10", "price": 1700, "type": "sold" },
+    { "date": "2026-06-12", "grade": "Raw", "price": 255, "type": "sold" },
+    { "date": "2026-05-28", "grade": "Raw", "price": 240, "type": "sold" }
+  ],
+  "bk-prizm-201819-luka-280-red": [
+    { "date": "2026-05-22", "grade": "PSA 10", "price": 5200, "type": "sold" },
+    { "date": "2026-06-19", "grade": "PSA 10", "price": 4800, "type": "active" }
+  ],
+  "bk-topps-chrome-200304-lebron-111-base": [
+    { "date": "2026-06-14", "grade": "PSA 10", "price": 6400, "type": "sold" },
+    { "date": "2026-05-25", "grade": "PSA 10", "price": 5900, "type": "sold" },
+    { "date": "2026-06-10", "grade": "PSA 9", "price": 1250, "type": "sold" },
+    { "date": "2026-06-21", "grade": "Raw", "price": 330, "type": "sold" }
+  ],
+  "bk-topps-chrome-200304-lebron-111-refractor": [
+    { "date": "2026-06-08", "grade": "PSA 9", "price": 4100, "type": "sold" },
+    { "date": "2026-05-19", "grade": "PSA 9", "price": 3850, "type": "sold" }
+  ],
+  "bb-topps-update-2011-trout-us175-base": [
+    { "date": "2026-06-16", "grade": "PSA 10", "price": 1180, "type": "sold" },
+    { "date": "2026-06-03", "grade": "PSA 10", "price": 1240, "type": "sold" },
+    { "date": "2026-06-13", "grade": "PSA 9", "price": 410, "type": "sold" },
+    { "date": "2026-06-22", "grade": "Raw", "price": 155, "type": "sold" }
+  ],
+  "bb-topps-2018-ohtani-150-base": [
+    { "date": "2026-06-15", "grade": "PSA 10", "price": 118, "type": "sold" },
+    { "date": "2026-06-01", "grade": "PSA 10", "price": 132, "type": "sold" },
+    { "date": "2026-06-20", "grade": "Raw", "price": 19, "type": "sold" }
+  ],
+  "fb-prizm-2017-mahomes-269-base": [
+    { "date": "2026-06-12", "grade": "PSA 10", "price": 1520, "type": "sold" },
+    { "date": "2026-05-29", "grade": "PSA 10", "price": 1400, "type": "sold" },
+    { "date": "2026-06-18", "grade": "Raw", "price": 205, "type": "sold" }
+  ],
+  "fb-prizm-2017-mahomes-269-silver": [
+    { "date": "2026-06-07", "grade": "PSA 10", "price": 5100, "type": "sold" }
+  ],
+  "tcg-pkmn-base-1999-charizard-4-unlimited": [
+    { "date": "2026-06-14", "grade": "PSA 10", "price": 3600, "type": "sold" },
+    { "date": "2026-05-27", "grade": "PSA 10", "price": 3400, "type": "sold" },
+    { "date": "2026-06-11", "grade": "PSA 9", "price": 1180, "type": "sold" },
+    { "date": "2026-06-19", "grade": "Raw", "price": 310, "type": "sold" }
+  ],
+  "tcg-pkmn-base-1999-charizard-4-first-edition": [
+    { "date": "2026-05-15", "grade": "PSA 9", "price": 12500, "type": "sold" },
+    { "date": "2026-06-05", "grade": "PSA 9", "price": 11800, "type": "active" }
+  ],
+  "tcg-pkmn-evolutions-2016-charizard-11-holo": [
+    { "date": "2026-06-16", "grade": "PSA 10", "price": 122, "type": "sold" },
+    { "date": "2026-06-02", "grade": "PSA 10", "price": 110, "type": "sold" },
+    { "date": "2026-06-21", "grade": "Raw", "price": 24, "type": "sold" }
+  ]
+}
