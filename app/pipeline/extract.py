@@ -1,6 +1,6 @@
 """Stage 1 — pull structured attributes from a messy listing title / scan text.
 
-Primary path: an LLM (GPT-4o-mini) does the fuzzy parsing it's good at.
+Primary path: an LLM (GPT-6 Luna) does the fuzzy parsing it's good at.
 Fallback path: a deterministic regex parser so the app still works with no API
 key (and as a safety net if the LLM call fails)."""
 
@@ -41,10 +41,20 @@ Return ONLY a JSON object with these keys (use null when unknown):
 Text: """
 
 
+def _current(name, new):
+    """OpenAI shuts the GPT-4o and GPT-4.1 families down on 14 January 2027; never call one, even if an old env var names it."""
+    return new if not name or name.startswith(("gpt-4o", "gpt-4.1", "gpt-4-", "tts-1")) else name
+
+
+# These models reason by default. Off keeps the demo fast and is what allows a temperature and tools.
+NO_REASONING = {"reasoning_effort": "none"}
+
+
 def _extract_llm(text: str) -> RawAttributes:
     resp = _openai().chat.completions.create(
-        model=os.getenv("OPENAI_CHAT_MODEL", "gpt-4o-mini"),
+        model=_current(os.getenv("OPENAI_CHAT_MODEL"), "gpt-6-luna"),
         temperature=0,
+        extra_body=NO_REASONING,
         response_format={"type": "json_object"},
         messages=[
             {"role": "system", "content": "You output only valid JSON."},
